@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root { --ink: #25281f; --muted: #77786e; --cream: #fbf8f1; --orange: #ed6a43; --green: #64775b; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--cream); color: var(--ink); font-family: Arial, Helvetica, sans-serif; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+.serif { font-family: Georgia, 'Times New Roman', serif; }
+.grain { background-image: radial-gradient(#b8aa8a 0.55px, transparent 0.55px); background-size: 9px 9px; }
+.food-image { background-size: cover; background-position: center; }
+.hide-scrollbar::-webkit-scrollbar { display: none; }
+.hide-scrollbar { scrollbar-width: none; }
